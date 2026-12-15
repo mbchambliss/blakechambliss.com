@@ -1,0 +1,167 @@
+:root {
+  --ground: #10261E;
+  --ink: #F1E9D2;
+  --rule: #3A5548;
+  --serif: Fraunces, Georgia, serif;
+  --sans: Inter, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #FFFFFF;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 12px;
+}
+
+.masthead,
+.contact-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.masthead-nav {
+  display: flex;
+  gap: 28px;
+}
+
+.masthead a {
+  padding: 12px 0;
+}
+
+.headline {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(56px, 10.5vw, 136px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.portrait {
+  flex: 0 0 240px;
+  width: 240px;
+  height: 300px;
+  object-fit: cover;
+  background: #FFFFFF;
+}
+
+.about {
+  flex: 999 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lede {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.body {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+  max-width: 560px;
+}
+
+.contact {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  border-top: 1.5px solid var(--ink);
+}
+
+.contact-title {
+  margin: 0;
+  padding: 16px 0 8px;
+}
+
+.contact a {
+  font-family: var(--serif);
+  font-size: 22px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.footer {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 24px;
+    gap: 36px;
+  }
+
+  main {
+    gap: 36px;
+  }
+
+  .content {
+    gap: 32px;
+  }
+
+  .lede {
+    font-size: 24px;
+  }
+}
