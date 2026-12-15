@@ -62,7 +62,7 @@ main {
 }
 
 .masthead,
-.contact-title {
+.section-title {
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -131,7 +131,7 @@ main {
   border-top: 1.5px solid var(--ink);
 }
 
-.contact-title {
+.section-title {
   margin: 0;
   padding: 16px 0 8px;
 }
@@ -141,6 +141,36 @@ main {
   font-size: 22px;
   padding: 10px 0;
   border-bottom: 1px solid var(--rule);
+}
+
+.education {
+  border-top: 1.5px solid var(--ink);
+}
+
+.degrees {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.degrees li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 32px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.degree {
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+.school {
+  font-size: 15px;
 }
 
 .footer {
@@ -161,7 +191,12 @@ main {
     gap: 32px;
   }
 
-  .lede {
+  .lede,
+  .degree {
     font-size: 24px;
+  }
+
+  .masthead-nav {
+    gap: 20px;
   }
 }
